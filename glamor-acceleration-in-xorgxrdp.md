@@ -1,0 +1,2 @@
+
+Glamor is an xorg module that used EGL and OpenGL to accelerate the 2D operations in Xorg.  It used GBM and Epoxy to access the OenGL calls.  It works with Mesa drivers only.  It does not work with NVivia propitiatory driver installed.  It does with with 
